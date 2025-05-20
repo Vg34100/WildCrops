@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "wildcrops:block/wild_potatoes_1",
+        "weight": 1
+      },
+      {
+        "model": "wildcrops:block/wild_potatoes_2",
+        "weight": 1
+      },
+      {
+        "model": "wildcrops:block/wild_potatoes_3",
+        "weight": 1
+      }
+    ]
+  }
+}

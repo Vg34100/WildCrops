@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#wildcrops:spawns_potatoes",
+  "features": "wildcrops:wild_potatoes",
+  "step": "vegetal_decoration"
+}
