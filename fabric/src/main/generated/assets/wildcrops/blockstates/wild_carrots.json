@@ -1,0 +1,15 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "wildcrops:block/wild_carrots_1"
+      },
+      {
+        "model": "wildcrops:block/wild_carrots_2"
+      },
+      {
+        "model": "wildcrops:block/wild_carrots_3"
+      }
+    ]
+  }
+}
